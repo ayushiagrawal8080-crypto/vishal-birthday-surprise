@@ -4,185 +4,574 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little World for Vishal ♡</title>
+<title>For Vishal, With Love ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background: #fff7fa;
-  color: #684b60;
-  text-align: center;
+:root {
+  --pink:#f2c5d8;
+  --deep:#bd789d;
+  --lavender:#e8ddf5;
+  --cream:#fffaf2;
+  --ink:#684b60;
+  --white:#fff;
 }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+button { font-family:inherit; cursor:pointer; }
+a { color:inherit; text-decoration:none; }
+
 nav {
-  position: sticky;
-  top: 0;
-  background: #fceaf2;
-  padding: 15px 5px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  z-index: 5;
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  justify-content:center;
+  gap:7px;
+  flex-wrap:wrap;
+  padding:13px 7px;
+  background:#fffaf2ed;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid #eedde6;
 }
 nav a {
-  color: #a45e83;
-  text-decoration: none;
-  font-size: 13px;
+  font-size:11px;
+  padding:8px 10px;
+  border-radius:20px;
 }
-section {
-  min-height: 75vh;
-  padding: 65px 20px;
-  scroll-margin-top: 55px;
+nav a:hover { background:var(--lavender); }
+
+.hero {
+  min-height:90vh;
+  padding:65px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 15% 20%,#fff 0 3%,transparent 4%),
+    linear-gradient(140deg,#f8dce9,#eee5fa 55%,#fff5e9);
 }
-.home {
-  background: linear-gradient(145deg,#fce8f1,#eee7fa,#fff8f0);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+.hero-inner { position:relative; z-index:2; max-width:600px; }
+.eyebrow {
+  letter-spacing:3px;
+  font-size:10px;
+  color:#a76b8d;
+}
+h1,h2,h3 {
+  font-family:'Playfair Display',serif;
 }
 h1 {
-  color: #bd779b;
-  font-size: clamp(35px,9vw,58px);
-  font-style: italic;
+  font-size:clamp(43px,11vw,75px);
+  line-height:1.12;
+  color:#ad7091;
+  margin:24px 0;
 }
-h2 { color: #bd779b; }
-p { line-height: 1.8; }
-button {
-  background: #d99ab8;
-  color: white;
-  border: none;
-  border-radius: 25px;
-  padding: 12px 22px;
-  margin: 8px;
-  font-family: inherit;
-  cursor: pointer;
+h1 em { color:#8e7ba9; }
+.hero p { line-height:1.8; font-size:14px; }
+.primary {
+  background:#b97b9c;
+  color:white;
+  padding:14px 25px;
+  border:0;
+  border-radius:30px;
+  margin-top:15px;
+  box-shadow:0 7px 18px #b97b9c35;
+  transition:.3s;
 }
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 18px;
-  margin: 15px auto;
-  max-width: 430px;
-  box-shadow: 0 5px 20px #d9b8ca33;
+.primary:hover { transform:translateY(-3px); }
+.flower {
+  position:absolute;
+  font-size:35px;
+  animation:float 5s ease-in-out infinite;
+  opacity:.8;
+}
+.f1 {top:15%;left:9%;}
+.f2 {top:22%;right:9%;animation-delay:1s;}
+.f3 {bottom:15%;left:15%;animation-delay:2s;}
+.f4 {bottom:13%;right:12%;animation-delay:1.5s;}
+@keyframes float {
+  0%,100% {transform:translateY(0) rotate(-8deg);}
+  50% {transform:translateY(-16px) rotate(8deg);}
+}
+@keyframes appear {
+  from {opacity:0;transform:translateY(15px);}
+  to {opacity:1;transform:translateY(0);}
+}
+section {
+  padding:75px 18px;
+  text-align:center;
+  scroll-margin-top:60px;
+}
+.section-label {
+  font-size:10px;
+  letter-spacing:3px;
+  color:#b17c9b;
+}
+h2 {
+  font-size:clamp(30px,7vw,43px);
+  color:#a96e90;
+  margin:12px 0;
+}
+.subtitle {
+  font-size:13px;
+  line-height:1.8;
+  color:#947b8d;
+}
+.soft {background:#f9edf3;}
+.lavender {background:#f0eafa;}
+
+.sticker {
+  display:inline-block;
+  background:white;
+  padding:8px 13px;
+  border-radius:5px;
+  box-shadow:2px 4px 12px #92758b20;
+  font-family:'Caveat',cursive;
+  transform:rotate(-4deg);
+  color:#a76d91;
+  margin:10px;
 }
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 12px;
-  max-width: 450px;
-  margin: auto;
+  max-width:650px;
+  margin:35px auto;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
 }
-.photo {
-  min-height: 140px;
-  border-radius: 15px;
-  background: #f3dce9;
-  display: grid;
-  place-items: center;
-  padding: 12px;
+.polaroid {
+  background:white;
+  padding:9px 9px 17px;
+  box-shadow:0 6px 20px #92758b20;
+  transform:rotate(-2deg);
+  transition:.3s;
+}
+.polaroid:nth-child(even) {transform:rotate(3deg);}
+.polaroid:hover {transform:rotate(0) translateY(-5px);}
+.polaroid img {
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  background:#eee1ed;
+  display:block;
+}
+.polaroid p {
+  font-family:'Caveat',cursive;
+  font-size:18px;
+  margin:10px 0 0;
+}
+.photo-placeholder {
+  aspect-ratio:1/1;
+  background:linear-gradient(145deg,#f4dbe8,#e9e0f5);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  color:#986d8d;
+  font-size:13px;
+}
+.photo-placeholder span {font-size:32px;}
+
+.letter-wrap {
+  max-width:430px;
+  margin:35px auto;
+}
+.envelope {
+  background:#e8c4d8;
+  border-radius:8px;
+  padding:35px 15px;
+  box-shadow:0 10px 25px #a47b9230;
+}
+.letter {
+  background:#fffaf2;
+  padding:25px 20px;
+  text-align:left;
+  line-height:1.9;
+  border-radius:5px;
+  display:none;
+  animation:appear .6s;
+}
+.letter.open {display:block;}
+.letter p {font-size:14px;}
+.hand {font-family:'Caveat',cursive;font-size:23px;color:#a76d91;}
+
+.reasons {
+  max-width:650px;
+  margin:30px auto;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+}
+.reason {
+  min-height:135px;
+  border:1px solid #f0dce8;
+  border-radius:14px;
+  background:white;
+  color:#a66e91;
+  padding:18px 10px;
+  box-shadow:0 5px 15px #b48ba21a;
+}
+.reason span {display:block;font-size:25px;margin-bottom:10px;}
+.reason p {font-size:12px;line-height:1.6;}
+.reason:hover {background:#f9e9f1;}
+
+.quiz-card {
+  max-width:440px;
+  background:white;
+  padding:25px 18px;
+  border-radius:18px;
+  margin:30px auto;
+  box-shadow:0 8px 25px #a78ca31c;
+}
+.quiz-card button {
+  display:block;
+  width:100%;
+  background:#f3eafa;
+  border:1px solid #e6d8f0;
+  color:#795d7c;
+  padding:13px;
+  border-radius:12px;
+  margin:10px 0;
+}
+.quiz-card button:hover {background:#f5dce9;}
+#quiz-result {font-family:'Caveat',cursive;font-size:23px;color:#ae7194;}
+
+.music {
+  position:fixed;
+  right:13px;
+  bottom:16px;
+  z-index:30;
+  background:#fff;
+  border:1px solid #eddae6;
+  padding:11px 16px;
+  border-radius:30px;
+  box-shadow:0 5px 20px #8b6c7c30;
+  color:#a46c8e;
 }
 footer {
-  background: #fceaf2;
-  padding: 25px;
+  background:#f4e6f0;
+  padding:35px 15px;
+  text-align:center;
+  font-family:'Caveat',cursive;
+  font-size:21px;
+  color:#a36b8e;
 }
-input[type=file] {
-  max-width: 100%;
-  margin: 12px;
+.heart {
+  position:fixed;
+  bottom:-30px;
+  pointer-events:none;
+  z-index:50;
+  animation:rise 5s linear forwards;
 }
-#answer { color: #b66c91; font-weight: bold; }
+@keyframes rise {
+  to {transform:translateY(-110vh) rotate(40deg);opacity:0;}
+}
+@media(max-width:380px) {
+  nav {gap:2px;}
+  nav a {font-size:10px;padding:7px;}
+}
 </style>
 </head>
 
 <body>
 
 <nav>
-<a href="#home">Home</a>
+<a href="#home">Home ♡</a>
 <a href="#memories">Memories</a>
 <a href="#letter">Letter</a>
 <a href="#reasons">Reasons</a>
 <a href="#quiz">Quiz</a>
 </nav>
 
-<section class="home" id="home">
-<p>✧ A LITTLE WORLD MADE JUST FOR YOU ✧</p>
-<h1>Happy Birthday,<br>Vishal ♡</h1>
-<p>Today, this little corner of the internet belongs to you.</p>
-<a href="#memories"><button>Open your surprise ♡</button></a>
-<p>Made with love, just for you.</p>
-</section>
+<header class="hero" id="home">
+<div class="flower f1">🌷</div>
+<div class="flower f2">✿</div>
+<div class="flower f3">♡</div>
+<div class="flower f4">🌸</div>
 
-<section id="memories">
-<h2>Our Little Memories ♡</h2>
-<p>Some moments deserve to be kept forever.</p>
+<div class="hero-inner">
+<p class="eyebrow">A LITTLE CORNER OF THE INTERNET</p>
+<h1>For You,<br><em>Vishal ♡</em></h1>
+<p>
+Some people make ordinary days feel special.<br>
+This little website is dedicated to one of them.
+</p>
+<div class="sticker">made with love ♡</div>
+<br>
+<a href="#memories">
+<button class="primary">Open your little surprise ✧</button>
+</a>
+<p style="font-family:Caveat;font-size:20px;">A little world, just for you.</p>
+</div>
+</header>
+
+<section id="memories" class="soft">
+<p class="section-label">CHAPTER ONE</p>
+<h2>Our little memories</h2>
+<p class="subtitle">A collection of moments I never want to forget.</p>
+<div class="sticker">little things, big feelings</div>
+
 <div class="gallery">
-<div class="photo">Our first memory ♡</div>
-<div class="photo">A favourite day ✧</div>
-<div class="photo">Little moments</div>
-<div class="photo">More memories ♡</div>
+
+<div class="polaroid">
+<div class="photo-placeholder"><span>📷</span>Our photo goes here</div>
+<p>One of my favourites ♡</p>
 </div>
-<p>Add your pictures in our next step!</p>
+
+<div class="polaroid">
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Dreamy golden sunset">
+<p>Golden little moments</p>
+</div>
+
+<div class="polaroid">
+<div class="photo-placeholder"><span>🌷</span>Add another photo</div>
+<p>A day to remember</p>
+</div>
+
+<div class="polaroid">
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="Beautiful flowers">
+<p>Pretty things and memories</p>
+</div>
+
+<div class="polaroid">
+<div class="photo-placeholder"><span>📷</span>Your favourite picture</div>
+<p>This one is special</p>
+</div>
+
+<div class="polaroid">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" alt="Beautiful dreamy landscape">
+<p>Somewhere in our memories</p>
+</div>
+
+</div>
+<p class="subtitle">More pictures, more stories, more us. ♡</p>
 </section>
 
-<section id="letter">
-<h2>A Letter For You</h2>
-<div class="card">
-<p>Dear Vishal,</p>
+<section id="letter" class="lavender">
+<p class="section-label">CHAPTER TWO</p>
+<h2>A letter for you</h2>
+<p class="subtitle">There's something I've been wanting to tell you...</p>
+
+<div class="letter-wrap">
+<div class="envelope">
+<div class="hand" style="font-size:27px;">A little letter ♡</div>
+<button class="primary" id="open-letter" onclick="toggleLetter()">Open my letter ✉</button>
+
+<div class="letter" id="letter-content">
+<p class="hand">Dear Vishal,</p>
 <p>
-Happy Birthday! I made this little website
-because I wanted to give you something
-personal and different.
+Happy Birthday! ♡
 </p>
 <p>
-I hope this new year brings you happiness,
-beautiful memories and countless reasons
-to smile.
+I wanted to make something different for you,
+something that you could open and revisit
+whenever you wanted.
 </p>
-<p>With love, ♡</p>
+<p>
+I hope your days are filled with happiness,
+your dreams find their way to you, and you
+always have reasons to smile.
+</p>
+<p>
+Thank you for being part of so many little
+moments that mean a lot to me.
+</p>
+<p class="hand">With lots of love,<br>Your favourite person ♡</p>
+</div>
+</div>
+</div>
+<p class="subtitle">P.S. This letter is only the beginning.</p>
+</section>
+
+<section id="reasons" class="soft">
+<p class="section-label">CHAPTER THREE</p>
+<h2>A hundred little reasons</h2>
+<p class="subtitle">Tap the cards. There's a little message inside each one.</p>
+
+<div class="reasons">
+<button class="reason" onclick="showReason(this,'Your smile makes ordinary days brighter.')">
+<span>🌷</span>Reason no. 01
+</button>
+<button class="reason" onclick="showReason(this,'You make the smallest moments worth remembering.')">
+<span>🦋</span>Reason no. 02
+</button>
+<button class="reason" onclick="showReason(this,'You have a way of making me smile.')">
+<span>💌</span>Reason no. 03
+</button>
+<button class="reason" onclick="showReason(this,'You are wonderfully and uniquely you.')">
+<span>✨</span>Reason no. 04
+</button>
+<button class="reason" onclick="showReason(this,'I appreciate the little things you do.')">
+<span>🌸</span>Reason no. 05
+</button>
+<button class="reason" onclick="showReason(this,'You deserve all the lovely things life has to offer.')">
+<span>♡</span>Reason no. 06
+</button>
 </div>
 </section>
 
-<section id="reasons">
-<h2>Little Reasons Why You're Special</h2>
-<p>Tap each card for a little surprise.</p>
+<section id="quiz" class="lavender">
+<p class="section-label">CHAPTER FOUR</p>
+<h2>Our little quiz</h2>
+<p class="subtitle">Let's see how well you know our little world!</p>
 
-<div class="card">
-<button onclick="reveal(this,'Your smile makes ordinary days brighter.')">Reason 01 ♡</button>
+<div class="quiz-card">
+<p id="question">Question 1: What's the most important thing about our memories?</p>
+<div id="options">
+<button onclick="answer(0)">The little moments</button>
+<button onclick="answer(1)">The big occasions</button>
+<button onclick="answer(2)">The photographs</button>
 </div>
-<div class="card">
-<button onclick="reveal(this,'You make even simple moments memorable.')">Reason 02 ♡</button>
-</div>
-<div class="card">
-<button onclick="reveal(this,'There is something special about being around you.')">Reason 03 ♡</button>
-</div>
-<div class="card">
-<button onclick="reveal(this,'You deserve all the happiness in the world.')">Reason 04 ♡</button>
+<p id="quiz-result"></p>
 </div>
 </section>
 
-<section id="quiz">
-<h2>How Well Do You Know Us? ♡</h2>
-<div class="card">
-<p>What is my favourite thing about our memories?</p>
-<button onclick="check('Every little moment!')">Every little moment</button>
-<button onclick="check('Exactly! The little things matter most.')">The little things</button>
-<button onclick="check('All our moments are special!')">Everything</button>
-<p id="answer"></p>
-</div>
+<section class="soft">
+<p class="section-label">ONE LAST THING</p>
+<h2>Before you go...</h2>
+<div class="sticker">A wish for you ♡</div>
+<p class="subtitle">
+May this year bring you beautiful surprises,<br>
+wonderful opportunities and endless happiness.
+</p>
+<h2 style="font-size:35px;">Happy Birthday, Vishal! ♡</h2>
+<p class="hand">You deserve a lovely day and an even lovelier year.</p>
 </section>
 
 <footer>
-<p>Made especially for Vishal ♡</p>
-<p>With love, always ✧</p>
+Made with a little bit of magic and lots of love ♡
+<br>
+For Vishal, always ✧
 </footer>
 
+<button class="music" onclick="toggleMusic()" id="music-button">♫ Music: Off</button>
+<audio id="music-player" loop></audio>
+
 <script>
-function reveal(button,message) {
-  button.parentElement.innerHTML =
-    '<p>' + message + '</p>';
+function toggleLetter() {
+  const letter = document.getElementById('letter-content');
+  const button = document.getElementById('open-letter');
+  letter.classList.toggle('open');
+  button.textContent = letter.classList.contains('open')
+    ? 'Close my letter ♡'
+    : 'Open my letter ✉';
 }
-function check(message) {
-  document.getElementById('answer').textContent = message;
+
+function showReason(button,message) {
+  button.innerHTML = '<span>💗</span><p>' + message + '</p>';
 }
+
+const questions = [
+  {
+    q:"What's the most important thing about our memories?",
+    a:["The little moments","The big occasions","The photographs"],
+    correct:0
+  },
+  {
+    q:"What makes a day more memorable?",
+    a:["A surprise","A lovely little moment together","A perfect picture"],
+    correct:1
+  },
+  {
+    q:"What's the best birthday gift?",
+    a:["Something expensive","Something thoughtful","A big party"],
+    correct:1
+  }
+];
+
+let current = 0;
+function answer(choice) {
+  const q = questions[current];
+  const result = document.getElementById('quiz-result');
+
+  if(choice === q.correct) {
+    result.textContent = "You got it! ♡";
+  } else {
+    result.textContent = "Nice try! Here's another chance. 💗";
+  }
+
+  current++;
+
+  if(current < questions.length) {
+    setTimeout(() => {
+      document.getElementById('question').textContent =
+        "Question " + (current + 1) + ": " + questions[current].q;
+      document.getElementById('options').innerHTML =
+        questions[current].a.map((option,i) =>
+          '<button onclick="answer(' + i + ')">' + option + '</button>'
+        ).join('');
+      result.textContent = "";
+    },900);
+  } else {
+    setTimeout(() => {
+      document.getElementById('question').textContent =
+        "You made it to the end! ♡";
+      document.getElementById('options').innerHTML =
+        '<button onclick="restartQuiz()">Play again</button>';
+      result.textContent =
+        "The sweetest part of this little quiz is that it was made just for you. Happy Birthday! 💗";
+    },900);
+  }
+}
+
+function restartQuiz() {
+  current = 0;
+  document.getElementById('question').textContent =
+    "Question 1: " + questions[0].q;
+  document.getElementById('options').innerHTML =
+    questions[0].a.map((option,i) =>
+      '<button onclick="answer(' + i + ')">' + option + '</button>'
+    ).join('');
+  document.getElementById('quiz-result').textContent = "";
+}
+
+let musicOn = false;
+function toggleMusic() {
+  const audio = document.getElementById('music-player');
+  const button = document.getElementById('music-button');
+
+  if(!audio.src) {
+    button.textContent = "Add music file first ♡";
+    return;
+  }
+
+  if(musicOn) {
+    audio.pause();
+    button.textContent = "♫ Music: Off";
+    musicOn = false;
+  } else {
+    audio.play().then(() => {
+      button.textContent = "♫ Music: On";
+      musicOn = true;
+    }).catch(() => {
+      button.textContent = "Tap to play music";
+    });
+  }
+}
+
+// Decorative floating hearts
+setInterval(() => {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.textContent = ['♡','♥','✧','🌸'][Math.floor(Math.random()*4)];
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.fontSize = (14 + Math.random()*14) + 'px';
+  heart.style.color = '#d48caf';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(),5000);
+},1600);
 </script>
 
 </body>
