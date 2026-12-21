@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little World for Vishal ♡</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff7fa;
+  color: #684b60;
+  text-align: center;
+}
+nav {
+  position: sticky;
+  top: 0;
+  background: #fceaf2;
+  padding: 15px 5px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  z-index: 5;
+}
+nav a {
+  color: #a45e83;
+  text-decoration: none;
+  font-size: 13px;
+}
+section {
+  min-height: 75vh;
+  padding: 65px 20px;
+  scroll-margin-top: 55px;
+}
+.home {
+  background: linear-gradient(145deg,#fce8f1,#eee7fa,#fff8f0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+h1 {
+  color: #bd779b;
+  font-size: clamp(35px,9vw,58px);
+  font-style: italic;
+}
+h2 { color: #bd779b; }
+p { line-height: 1.8; }
+button {
+  background: #d99ab8;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 22px;
+  margin: 8px;
+  font-family: inherit;
+  cursor: pointer;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  margin: 15px auto;
+  max-width: 430px;
+  box-shadow: 0 5px 20px #d9b8ca33;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  max-width: 450px;
+  margin: auto;
+}
+.photo {
+  min-height: 140px;
+  border-radius: 15px;
+  background: #f3dce9;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+footer {
+  background: #fceaf2;
+  padding: 25px;
+}
+input[type=file] {
+  max-width: 100%;
+  margin: 12px;
+}
+#answer { color: #b66c91; font-weight: bold; }
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#memories">Memories</a>
+<a href="#letter">Letter</a>
+<a href="#reasons">Reasons</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section class="home" id="home">
+<p>✧ A LITTLE WORLD MADE JUST FOR YOU ✧</p>
+<h1>Happy Birthday,<br>Vishal ♡</h1>
+<p>Today, this little corner of the internet belongs to you.</p>
+<a href="#memories"><button>Open your surprise ♡</button></a>
+<p>Made with love, just for you.</p>
+</section>
+
+<section id="memories">
+<h2>Our Little Memories ♡</h2>
+<p>Some moments deserve to be kept forever.</p>
+<div class="gallery">
+<div class="photo">Our first memory ♡</div>
+<div class="photo">A favourite day ✧</div>
+<div class="photo">Little moments</div>
+<div class="photo">More memories ♡</div>
+</div>
+<p>Add your pictures in our next step!</p>
+</section>
+
+<section id="letter">
+<h2>A Letter For You</h2>
+<div class="card">
+<p>Dear Vishal,</p>
+<p>
+Happy Birthday! I made this little website
+because I wanted to give you something
+personal and different.
+</p>
+<p>
+I hope this new year brings you happiness,
+beautiful memories and countless reasons
+to smile.
+</p>
+<p>With love, ♡</p>
+</div>
+</section>
+
+<section id="reasons">
+<h2>Little Reasons Why You're Special</h2>
+<p>Tap each card for a little surprise.</p>
+
+<div class="card">
+<button onclick="reveal(this,'Your smile makes ordinary days brighter.')">Reason 01 ♡</button>
+</div>
+<div class="card">
+<button onclick="reveal(this,'You make even simple moments memorable.')">Reason 02 ♡</button>
+</div>
+<div class="card">
+<button onclick="reveal(this,'There is something special about being around you.')">Reason 03 ♡</button>
+</div>
+<div class="card">
+<button onclick="reveal(this,'You deserve all the happiness in the world.')">Reason 04 ♡</button>
+</div>
+</section>
+
+<section id="quiz">
+<h2>How Well Do You Know Us? ♡</h2>
+<div class="card">
+<p>What is my favourite thing about our memories?</p>
+<button onclick="check('Every little moment!')">Every little moment</button>
+<button onclick="check('Exactly! The little things matter most.')">The little things</button>
+<button onclick="check('All our moments are special!')">Everything</button>
+<p id="answer"></p>
+</div>
+</section>
+
+<footer>
+<p>Made especially for Vishal ♡</p>
+<p>With love, always ✧</p>
+</footer>
+
+<script>
+function reveal(button,message) {
+  button.parentElement.innerHTML =
+    '<p>' + message + '</p>';
+}
+function check(message) {
+  document.getElementById('answer').textContent = message;
+}
+</script>
+
+</body>
+</html>
