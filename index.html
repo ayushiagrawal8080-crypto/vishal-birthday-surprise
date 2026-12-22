@@ -282,6 +282,98 @@ footer {
   nav {gap:2px;}
   nav a {font-size:10px;padding:7px;}
 }
+
+/* VINTAGE LOVE LETTER */
+.envelope-container {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.envelope {
+  position: relative;
+  background: #d9b8c9;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(80, 45, 65, 0.18);
+  border: 2px solid #c69bad;
+}
+
+.letter-paper {
+  position: relative;
+  z-index: 2;
+  background: #fff9ec;
+  color: #594653;
+  padding: 35px 28px;
+  border: 1px solid #e6d6b9;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(80, 45, 65, 0.12);
+  text-align: left;
+  animation: letterAppear 1.2s ease;
+}
+
+.letter-content {
+  font-family: Georgia, serif;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.letter-heading {
+  text-align: center;
+  font-family: cursive;
+  font-size: 23px;
+  color: #a45e7c;
+  margin-bottom: 25px;
+}
+
+.letter-content h2 {
+  text-align: center;
+  color: #a45e7c;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.letter-content h3 {
+  text-align: center;
+  color: #a45e7c;
+  font-family: cursive;
+  font-size: 24px;
+  margin-top: 25px;
+}
+
+.envelope-caption {
+  color: #805c73;
+  font-family: cursive;
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .envelope-container {
+    padding: 12px;
+  }
+
+  .letter-paper {
+    padding: 25px 18px;
+  }
+
+  .letter-content {
+    font-size: 14px;
+  }
+  }
+  
 </style>
 </head>
 
@@ -369,42 +461,54 @@ This little website is dedicated to one of them.
 <p class="subtitle">More pictures, more stories, more us. ♡</p>
 </section>
 
+
 <section id="letter" class="lavender">
-<p class="section-label">CHAPTER TWO</p>
-<h2>A letter for you</h2>
-<p class="subtitle">There's something I've been wanting to tell you...</p>
+  <div class="envelope-container">
+    <div class="envelope">
+      <div class="envelope-flap"></div>
+      <div class="letter-paper">
+        <div class="letter-content">
+          <p class="letter-heading">
+            To the Man I Want to Spend My Whole Life With ♡
+          </p>
 
-<div class="letter-wrap">
-<div class="envelope">
-<div class="hand" style="font-size:27px;">A little letter ♡</div>
-<button class="primary" id="open-letter" onclick="toggleLetter()">Open my letter ✉</button>
+          <h2>HAPPY BIRTHDAY, DEAR &lt;333</h2>
 
-<div class="letter" id="letter-content">
-<p class="hand">Dear Vishal,</p>
-<p>
-Happy Birthday! ♡
-</p>
-<p>
-I wanted to make something different for you,
-something that you could open and revisit
-whenever you wanted.
-</p>
-<p>
-I hope your days are filled with happiness,
-your dreams find their way to you, and you
-always have reasons to smile.
-</p>
-<p>
-Thank you for being part of so many little
-moments that mean a lot to me.
-</p>
-<p class="hand">With lots of love,<br>Your favourite person ♡</p>
-</div>
-</div>
-</div>
-<p class="subtitle">P.S. This letter is only the beginning.</p>
+          <p>
+            I still remember the very first time we met, how I fell in love
+            with you and your smile, and how everything happened so unexpectedly.
+            I feel beyond blessed and thankful that someone like you came into my life.
+          </p>
+
+          <p>
+            Thank you... thank you for making me realise that I deserve to be loved,
+            to be happy, and to have someone as amazing as you are!!
+          </p>
+
+          <p>
+            I hope your birthday this year is better than all your past ones.
+            You deserve to experience beautiful things, happiness, and everything
+            good that life has to offer.
+          </p>
+
+          <p>
+            Thank you so much for being the person you are. I feel so grateful
+            that our paths crossed, and even more grateful to have you in my life.
+          </p>
+
+          <p>
+            I hope we get to create countless more memories, share endless laughter,
+            and celebrate many more birthdays together.
+          </p>
+
+          <h3>LOVE YOU ... ♡</h3>
+        </div>
+      </div>
+    </div>
+    <p class="envelope-caption">A little letter, written from the heart ♡</p>
+  </div>
 </section>
-
+  
 <section id="reasons" class="soft">
 <p class="section-label">CHAPTER THREE</p>
 <h2>A hundred little reasons</h2>
